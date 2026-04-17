@@ -1,0 +1,17 @@
+{
+  "_comment": "Automation-ready blog data file. Add new posts here and they auto-appear on the site.",
+  "_instructions": "Each post needs: slug, category, title, excerpt, date, readTime, ctaProduct (key from LINKS), ctaText",
+  "scheduledPosts": [],
+  "featuredSlugs": [
+    "crypto-for-beginners-complete-guide",
+    "how-to-make-money-with-crypto",
+    "binance-complete-guide-beginners"
+  ],
+  "categories": ["Beginner", "Passive Income", "Trading"],
+  "siteConfig": {
+    "postsPerPage": 9,
+    "defaultCtaProduct": "cryptoCourse",
+    "enableComments": false,
+    "enableNewsletter": true
+  }
+}
